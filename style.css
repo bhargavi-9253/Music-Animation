@@ -1,0 +1,77 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px; 
+    
+    background-image: url("https://previews.123rf.com/images/dtosh/dtosh1801/dtosh180100052/94727753-seamless-pattern-wallpaper-of-realistic-musical-notes-vector-illustration.jpg");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+.container{
+    width: 500px;
+    height: 500px;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    gap:30px; 
+    
+}
+.child{
+    width: 10px;
+    height: 100px;
+    background-color:white;
+    border-radius: 30px;
+    
+    animation-name: music;
+    animation: music 1s ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.child-1{
+    animation-delay:0.1s ;
+}
+.child-2{
+    animation-delay:0.3s ;
+}
+.child-3{
+    animation-delay:0.1s ;
+}
+.child-4{
+    animation-delay:0.5s ;
+}
+.child-5{
+    animation-delay: 0.2s;
+}
+.child-6{
+    animation-delay: 0.4s;
+}
+.child-7{
+    animation-delay: 0.3s;
+}
+.child-8{
+    animation-delay:0.1s ;
+}
+.child-9{
+    animation-delay:0.3s ;
+}
+@keyframes music {
+    0%{
+        transform: scaleY(0.3);
+    }
+    25%{
+      transform: scaleY(1.5);
+    }
+    50%{
+        transform: scaleY(1);
+    }
+    75%{
+        transform: scaleY(2.5);
+    }
+    100%{
+         transform: scaleY(0.3);
+    }
+}
